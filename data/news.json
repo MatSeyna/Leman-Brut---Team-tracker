@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T07:56:44+00:00",
+ "fetched_at": "2026-11-29T20:53:00+00:00",
  "goonhammer": [
   {
    "title": "[40K] Competitive Innovations in 11th: Hark, Angels pt.3",
@@ -39,6 +39,15 @@
  ],
  "wcfr": [
   {
+   "title": "L’Aperçu du Dimanche – La Légion des Damnés se matérialise pour Kill Team",
+   "url": "https://www.warhammer-community.com/fr-fr/articles/kj2ljibq/lapercu-du-dimanche-la-legion-des-damnes-se-materialise-pour-kill-team/",
+   "date": "2026-11-29T00:00:00+00:00",
+   "summary": "Des Space Marines spectraux, des Nobz brutaux et la terrifiante Terreur Rouge débarquent en précommande la semaine prochaine.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/sundaypreview-nov29-1-feature_fre-2fritmds8y.jpg",
+   "lang": "fr",
+   "uuid": "kj2ljibq"
+  },
+  {
    "title": "Watch The Butcher’s Nails now",
    "url": "https://www.warhammer-community.com/en-gb/articles/2kmzjoy4/watch-the-butchers-nails-now/",
    "date": "2026-11-27T00:00:00+00:00",
@@ -73,15 +82,6 @@
    "image": "https://assets.warhammer-community.com/worldchamps_40kstats-nov25-1-feature-znan2rbt8p.jpg",
    "lang": "en",
    "uuid": "sozb6fcs"
-  },
-  {
-   "title": "Nouvelle bande-annonce Dawn of War IV – et un sous-mains à obtenir en magasins",
-   "url": "https://www.warhammer-community.com/fr-fr/articles/p6yqw1br/nouvelle-bande-annonce-dawn-of-war-iv-et-un-sous-mains-a-obtenir-en-magasins/",
-   "date": "2026-11-23T00:00:00+00:00",
-   "summary": "Obtenez un sous-mains Dawn of War IV en faisant des achats dans votre magasin Warhammer.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/dow_gametrailer-nov23-1-feature-dlurh0gifn.jpg",
-   "lang": "fr",
-   "uuid": "p6yqw1br"
   }
  ]
 }
