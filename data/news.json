@@ -1,6 +1,13 @@
 {
- "fetched_at": "2026-11-30T08:59:01+00:00",
+ "fetched_at": "2026-12-01T03:10:08+00:00",
  "goonhammer": [
+  {
+   "title": "[40k] Weekend Update: November 30, 2026",
+   "url": "https://www.tabletopbattles.com/40k-weekend-update-november-30-2026/",
+   "date": "2026-11-30T19:00:58+00:00",
+   "summary": "Weekend Update is here, dominated both in 40K and non-40K by talk about the upcoming World Championships of Warhammer, as well as event results from the weekend.",
+   "image": null
+  },
   {
    "title": "[40K] Competitive Innovations in 11th: Hark, Angels pt.3",
    "url": "https://www.tabletopbattles.com/40k-competitive-innovations-in-11th-hark-angels-pt-3/",
@@ -28,16 +35,18 @@
    "date": "2026-11-25T14:00:52+00:00",
    "summary": "We are once again reporting that Dark Angels are winning lots of games. Shocking scenes in part 1 of Competitive Innovations.",
    "image": null
-  },
-  {
-   "title": "Competitive Intel: 40K WCW Army Lists from Our Team",
-   "url": "https://www.tabletopbattles.com/competitive-intel-40k-wcw-army-lists-from-our-team/",
-   "date": "2026-11-24T15:30:28+00:00",
-   "summary": "The TTB 40K braintrust is headed to the World Championships of Warhammer, and the gang is sharing their lists and the logic behind them for subscribers!",
-   "image": null
   }
  ],
  "wcfr": [
+  {
+   "title": "Warhammer 40,000: Dawn of War IV makes planetfall",
+   "url": "https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/",
+   "date": "2026-11-30T00:00:00+00:00",
+   "summary": "Return to Kronus with the Commander Edition of Dawn of War IV.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/dow4_launch-nov30-1-feature-i4rgcbpeyr.jpg",
+   "lang": "en",
+   "uuid": "r9tlba19"
+  },
   {
    "title": "L’Aperçu du Dimanche – La Légion des Damnés se matérialise pour Kill Team",
    "url": "https://www.warhammer-community.com/fr-fr/articles/kj2ljibq/lapercu-du-dimanche-la-legion-des-damnes-se-materialise-pour-kill-team/",
@@ -73,15 +82,6 @@
    "image": "https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/sm2_update-nov24-1-feature-ojhkwsbl9w.jpg",
    "lang": "en",
    "uuid": "2zhyknfw"
-  },
-  {
-   "title": "Warhammer 40,000 stats at a glance – World Championships of Warhammer 2026",
-   "url": "https://www.warhammer-community.com/en-gb/articles/sozb6fcs/warhammer-40000-stats-at-a-glance-world-championships-of-warhammer-2026/",
-   "date": "2026-11-25T00:00:00+00:00",
-   "summary": "See which factions will be most popular in Barcelona next week.",
-   "image": "https://assets.warhammer-community.com/worldchamps_40kstats-nov25-1-feature-znan2rbt8p.jpg",
-   "lang": "en",
-   "uuid": "sozb6fcs"
   }
  ]
 }
