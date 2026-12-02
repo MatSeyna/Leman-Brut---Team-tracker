@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T03:10:08+00:00",
+ "fetched_at": "2026-12-02T11:18:54+00:00",
  "goonhammer": [
   {
    "title": "[40k] Weekend Update: November 30, 2026",
@@ -39,6 +39,33 @@
  ],
  "wcfr": [
   {
+   "title": "The Kill Team rules update – December 2026",
+   "url": "https://www.warhammer-community.com/en-gb/articles/nvmk1oyg/the-kill-team-rules-update-december-2026/",
+   "date": "2026-12-02T00:00:00+00:00",
+   "summary": "See the latest adjustments for your favourite kill teams.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/kt_update-dec02-1-feature-rcafp16rhj.jpg",
+   "lang": "en",
+   "uuid": "nvmk1oyg"
+  },
+  {
+   "title": "Christmas Countdown 1: Realm of Silence extract",
+   "url": "https://www.warhammer-community.com/en-gb/articles/uizci64j/christmas-countdown-1-realm-of-silence-extract/",
+   "date": "2026-12-01T00:00:00+00:00",
+   "summary": "Enjoy a free chapter from the Death Guard novel.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdown1-1-feature-ni9ss4zlvu.jpg",
+   "lang": "en",
+   "uuid": "uizci64j"
+  },
+  {
+   "title": "Legion of the Damned rules in Kill Team",
+   "url": "https://www.warhammer-community.com/en-gb/articles/jta18cun/legion-of-the-damned-rules-in-kill-team/",
+   "date": "2026-12-01T00:00:00+00:00",
+   "summary": "Ghostly power grows as spectral Space Marines strike from the ether.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/kt_lotdfocus-dec01-1-feature-gsptylxzl4.jpg",
+   "lang": "en",
+   "uuid": "jta18cun"
+  },
+  {
    "title": "Warhammer 40,000: Dawn of War IV makes planetfall",
    "url": "https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/",
    "date": "2026-11-30T00:00:00+00:00",
@@ -55,33 +82,6 @@
    "image": "https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/sundaypreview-nov29-1-feature_fre-2fritmds8y.jpg",
    "lang": "fr",
    "uuid": "kj2ljibq"
-  },
-  {
-   "title": "Watch The Butcher’s Nails now",
-   "url": "https://www.warhammer-community.com/en-gb/articles/2kmzjoy4/watch-the-butchers-nails-now/",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "The new Warhammer 40,000 animation has dropped on Warhammer TV.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/butchersnails-nov27-1-feature-bsikvdqgkz.jpg",
-   "lang": "en",
-   "uuid": "2kmzjoy4"
-  },
-  {
-   "title": "Show your true colours in Dawn of War IV",
-   "url": "https://www.warhammer-community.com/en-gb/articles/zpan8d3y/show-your-true-colours-in-dawn-of-war-iv/",
-   "date": "2026-11-26T00:00:00+00:00",
-   "summary": "Design your dream power armour before you head off to fight on Kronus.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/dow_armypainter-nov26-1-feature-awlkbvrjb8.jpg",
-   "lang": "en",
-   "uuid": "zpan8d3y"
-  },
-  {
-   "title": "Deathwatch and Mortifactors headline new Space Marine 2 update",
-   "url": "https://www.warhammer-community.com/en-gb/articles/2zhyknfw/deathwatch-and-mortifactors-headline-new-space-marine-2-update/",
-   "date": "2026-11-26T00:00:00+00:00",
-   "summary": "New free cosmetics and a reworked Vanguard class arrive for the Warhammer 40,000 video game.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/sm2_update-nov24-1-feature-ojhkwsbl9w.jpg",
-   "lang": "en",
-   "uuid": "2zhyknfw"
   }
  ]
 }
