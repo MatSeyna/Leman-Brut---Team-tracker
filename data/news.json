@@ -1,6 +1,20 @@
 {
- "fetched_at": "2026-12-07T08:55:54+00:00",
+ "fetched_at": "2026-12-08T02:34:27+00:00",
  "goonhammer": [
+  {
+   "title": "[40k] Weekend Update: December 7, 2026 - The World Championships of Warhammer",
+   "url": "https://www.tabletopbattles.com/40k-weekend-update-december-7-2026-the-world-championships-of-warhammer/",
+   "date": "2026-12-07T17:52:53+00:00",
+   "summary": "The Weekend Update is here, and this week we're focusing in on Games Workshops events, most specifically the World Championships of Warhammer.",
+   "image": null
+  },
+  {
+   "title": "[40k] Competitive Innovations in 11th: Battle Before Barcelona pt.3",
+   "url": "https://www.tabletopbattles.com/40k-competitive-innovations-in-11th-battle-before-barcelona-pt-3/",
+   "date": "2026-12-07T14:03:02+00:00",
+   "summary": "Wings is clearing the decks after several days stuck in the shadow round realm, finishing off part 3 of Competitive Innovations from the pre-WCW week.",
+   "image": null
+  },
   {
    "title": "[40k] Competitive Innovations in 11th: Battle Before Barcelona pt.2",
    "url": "https://www.tabletopbattles.com/40k-competitive-innovations-in-11th-battle-before-barcelona-pt-2/",
@@ -14,16 +28,36 @@
    "date": "2026-12-03T21:59:52+00:00",
    "summary": "The rules for the new Legion of the Damned Kill Team dropped on WarCom today and the implications for 40K are...significant. Isaac and Condit take a look.",
    "image": null
-  },
-  {
-   "title": "[40k] Competitive Innovations in 11th: Battle Before Barcelona pt.1",
-   "url": "https://www.tabletopbattles.com/40k-competitive-innovations-in-11th-battle-before-barcelona-pt-1/",
-   "date": "2026-12-02T14:00:26+00:00",
-   "summary": "It was the night before WCW, and all across the Land, Iron Hands were stirring, just as was planned. It's part one of Competitive Innovations.",
-   "image": null
   }
  ],
  "wcfr": [
+  {
+   "title": "Warhammer 40,000: December Core Rules updates this week",
+   "url": "https://www.warhammer-community.com/en-gb/articles/1hsti6ax/warhammer-40000-december-core-rules-updates-this-week/",
+   "date": "2026-12-07T00:00:00+00:00",
+   "summary": "The December update is coming – here are some of the really important bits.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/40k_corerulesupdate-dec07-1-feature-yzao0dy9ha.jpg",
+   "lang": "en",
+   "uuid": "1hsti6ax"
+  },
+  {
+   "title": "Christmas Countdown 7: Throne Questoris extract",
+   "url": "https://www.warhammer-community.com/en-gb/articles/3izmvmga/christmas-countdown-7-throne-questoris-extract/",
+   "date": "2026-12-07T00:00:00+00:00",
+   "summary": "Enjoy a free chapter from the recent Warhammer 40,000 novel.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown7-1-feature-uhbix7mcpb.jpg",
+   "lang": "en",
+   "uuid": "3izmvmga"
+  },
+  {
+   "title": "REVEALED – New Officio Assassinorum agents sighted",
+   "url": "https://www.warhammer-community.com/en-gb/articles/qzu0l9zw/revealed-new-officio-assassinorum-agents-sighted/",
+   "date": "2026-12-07T00:00:00+00:00",
+   "summary": "A deadly duo emerges from the shadows.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/1-feature-3ayc06rln1.jpg",
+   "lang": "en",
+   "uuid": "qzu0l9zw"
+  },
   {
    "title": "Just Another Kill Team Podcast chat Armageddon",
    "url": "https://www.warhammer-community.com/en-gb/articles/1ddtlkam/just-another-kill-team-podcast-chat-armageddon/",
@@ -41,33 +75,6 @@
    "image": "https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/kt_approps-dec04-1-feature-ljlk2kdwtx.jpg",
    "lang": "en",
    "uuid": "kgxjgcwa"
-  },
-  {
-   "title": "Warhammer art through the years: Armageddon and the Legion of the Damned",
-   "url": "https://www.warhammer-community.com/en-gb/articles/nma5xjay/warhammer-art-through-the-years-armageddon-and-the-legion-of-the-damned/",
-   "date": "2026-12-04T00:00:00+00:00",
-   "summary": "We’ve headed back to the notorious planet for some classic artwork.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/armageddonart-dec04-1-feature-ttw8nqd4nn.jpg",
-   "lang": "en",
-   "uuid": "nma5xjay"
-  },
-  {
-   "title": "Damned Legionnaires fire into the fray",
-   "url": "https://www.warhammer-community.com/en-gb/articles/y7ue3ict/damned-legionnaires-fire-into-the-fray/",
-   "date": "2026-12-03T00:00:00+00:00",
-   "summary": "Add the new spectral Space Marines to your army in Warhammer 40,000.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/40k_lotdrules-dec03-1-feature-pwnkd6mkqf.jpg",
-   "lang": "en",
-   "uuid": "y7ue3ict"
-  },
-  {
-   "title": "Ork Nobz prove might makes right in Kill Team",
-   "url": "https://www.warhammer-community.com/en-gb/articles/afnjkr7i/ork-nobz-prove-might-makes-right-in-kill-team/",
-   "date": "2026-12-02T00:00:00+00:00",
-   "summary": "Be the biggest, hardest git around with new Ork rules.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/kt_nobzfocus-dec02-1-feature-kcsvs7xdtf.jpg",
-   "lang": "en",
-   "uuid": "afnjkr7i"
   }
  ]
 }
