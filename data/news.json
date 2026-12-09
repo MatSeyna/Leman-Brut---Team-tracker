@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T23:46:23+00:00",
+ "fetched_at": "2026-12-09T11:58:17+00:00",
  "goonhammer": [
   {
    "title": "[40k] Weekend Update: December 7, 2026 - The World Championships of Warhammer",
@@ -32,6 +32,24 @@
  ],
  "wcfr": [
   {
+   "title": "The Warhammer 40,000 Balance Update",
+   "url": "https://www.warhammer-community.com/en-gb/articles/hinyh1uu/update-to-the-warhammer-40000-rules-site/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "summary": "The Munitorum Field Manual is changing",
+   "image": "https://assets.warhammer-community.com/40k_update-dec09-1-feature-t8lqvxob1f.jpg",
+   "lang": "en",
+   "uuid": "hinyh1uu"
+  },
+  {
+   "title": "Warhammer 40,000: December update – Xenos armies",
+   "url": "https://www.warhammer-community.com/en-gb/articles/zc6wtedd/warhammer-40000-december-update-xenos-armies/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "summary": "There are big updates afoot – see how they’ll impact your armies.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/40k_xenosupdate-dec09-1-feature-9syrzhcevv.jpg",
+   "lang": "en",
+   "uuid": "zc6wtedd"
+  },
+  {
    "title": "Warhammer 40,000: December update – Forces of Chaos",
    "url": "https://www.warhammer-community.com/en-gb/articles/moqhz9rf/warhammer-40000-december-update-forces-of-chaos/",
    "date": "2026-12-08T00:00:00+00:00",
@@ -57,24 +75,6 @@
    "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/whplus-dec08-1-feature-an0rfc1bzl.jpg",
    "lang": "en",
    "uuid": "tkf1a4js"
-  },
-  {
-   "title": "Warhammer 40,000: December Core Rules updates this week",
-   "url": "https://www.warhammer-community.com/en-gb/articles/1hsti6ax/warhammer-40000-december-core-rules-updates-this-week/",
-   "date": "2026-12-07T00:00:00+00:00",
-   "summary": "The December update is coming – here are some of the really important bits.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/40k_corerulesupdate-dec07-1-feature-yzao0dy9ha.jpg",
-   "lang": "en",
-   "uuid": "1hsti6ax"
-  },
-  {
-   "title": "Christmas Countdown 7: Throne Questoris extract",
-   "url": "https://www.warhammer-community.com/en-gb/articles/3izmvmga/christmas-countdown-7-throne-questoris-extract/",
-   "date": "2026-12-07T00:00:00+00:00",
-   "summary": "Enjoy a free chapter from the recent Warhammer 40,000 novel.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown7-1-feature-uhbix7mcpb.jpg",
-   "lang": "en",
-   "uuid": "3izmvmga"
   }
  ]
 }

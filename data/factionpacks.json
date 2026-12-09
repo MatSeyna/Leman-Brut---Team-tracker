@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-08T23:46:27+00:00",
+ "fetched_at": "2026-12-09T11:58:20+00:00",
  "source": "https://www.warhammer-community.com/en-gb/downloads/warhammer-40000/",
  "packs": {
   "adepta_sororitas": {
    "name": "Adepta Sororitas",
-   "url": "https://assets.warhammer-community.com/eng_14-10_wh40k_-faction_pack_adepta_sororitas-kby0nywexj-dg7kvr3iiy.pdf",
-   "file": "eng_14-10_wh40k_-faction_pack_adepta_sororitas-kby0nywexj-dg7kvr3iiy.pdf",
-   "date": "14/10/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_adepta_sororitas-brgttadtnd-o7uqj1145n.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_adepta_sororitas-brgttadtnd-o7uqj1145n.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
@@ -20,9 +20,9 @@
   },
   "adeptus_mechanicus": {
    "name": "Adeptus Mechanicus",
-   "url": "https://assets.warhammer-community.com/eng_14-10_wh40k_-faction_pack_adeptus-mechanicus-g0jwiuyz3x-f5itnst9j9.pdf",
-   "file": "eng_14-10_wh40k_-faction_pack_adeptus-mechanicus-g0jwiuyz3x-f5itnst9j9.pdf",
-   "date": "14/10/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-xoeetyfxlh-cecjoqfmx0.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
@@ -36,17 +36,17 @@
   },
   "aeldari": {
    "name": "Aeldari",
-   "url": "https://assets.warhammer-community.com/eng_14-10_wh40k_-faction_pack_aeldari-seqmcs1mu0-g8gzewikcm.pdf",
-   "file": "eng_14-10_wh40k_-faction_pack_aeldari-seqmcs1mu0-g8gzewikcm.pdf",
-   "date": "14/10/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_aeldari-zpmzj7sm3z-unipcf0jh5.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_aeldari-zpmzj7sm3z-unipcf0jh5.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
   "astra_militarum": {
    "name": "Astra Militarum",
-   "url": "https://assets.warhammer-community.com/eng_30-09_wh40k_faction_pack_astra_militarum-1hevkhdpmv-stfkch2tsz.pdf",
-   "file": "eng_30-09_wh40k_faction_pack_astra_militarum-1hevkhdpmv-stfkch2tsz.pdf",
-   "date": "30/09/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_astra_militarum-o8vxvu0qv9-wfeykk95wd.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_astra_militarum-o8vxvu0qv9-wfeykk95wd.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
@@ -60,25 +60,25 @@
   },
   "chaos_daemons": {
    "name": "Chaos Daemons",
-   "url": "https://assets.warhammer-community.com/eng_30-09_wh40k_faction_pack_chaos_daemons-e67vyzvv3x-mownb49uc3.pdf",
-   "file": "eng_30-09_wh40k_faction_pack_chaos_daemons-e67vyzvv3x-mownb49uc3.pdf",
-   "date": "30/09/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_chaos_daemons-rvibmnb3g1-t9nu1ouxda.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
   "chaos_knights": {
    "name": "Chaos Knights",
-   "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_chaos_knights-87ywk2jovh-xk68yzyb18.pdf",
-   "file": "eng_wh40k_faction_pack_chaos_knights-87ywk2jovh-xk68yzyb18.pdf",
-   "date": "26/08/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_chaos_knights-bhrr78q4tc-a8ipwgohad.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
   "chaos_space_marines": {
    "name": "Chaos Space Marines",
-   "url": "https://assets.warhammer-community.com/eng_30-09_wh40k_faction_pack_chaos_space_marines-xlmrglqa2b-zd2fzntrqu.pdf",
-   "file": "eng_30-09_wh40k_faction_pack_chaos_space_marines-xlmrglqa2b-zd2fzntrqu.pdf",
-   "date": "30/09/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_chaos_space_marines-ogecatfbce-zfeeb9fpbp.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
@@ -92,73 +92,73 @@
   },
   "death_guard": {
    "name": "Death Guard",
-   "url": "https://assets.warhammer-community.com/eng_30-09_wh40k_faction_pack_death_guard-bp5c8lcjq6-i4ew7urwyk.pdf",
-   "file": "eng_30-09_wh40k_faction_pack_death_guard-bp5c8lcjq6-i4ew7urwyk.pdf",
-   "date": "30/09/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_death_guard-htbogv6ded-qlv3ptlitn.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_death_guard-htbogv6ded-qlv3ptlitn.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
   "drukhari": {
    "name": "Drukhari",
-   "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_drukhari-p7mpvgnmnn-clii96hzh6.pdf",
-   "file": "eng_wh40k_faction_pack_drukhari-p7mpvgnmnn-clii96hzh6.pdf",
-   "date": "26/08/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_drukhari-mku1rj8bdw-vipevrhlyd.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_drukhari-mku1rj8bdw-vipevrhlyd.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
   "emperors_children": {
    "name": "Emperor’s Children",
-   "url": "https://assets.warhammer-community.com/eng_30-09_wh40k_faction_pack_emperors_children-xp2mhzppxs-1cvykicdxu.pdf",
-   "file": "eng_30-09_wh40k_faction_pack_emperors_children-xp2mhzppxs-1cvykicdxu.pdf",
-   "date": "30/09/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_emperor_s_children-o6qrh1sdv7-x6x4lzlllh.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
   "genestealer_cults": {
    "name": "Genestealer Cults",
-   "url": "https://assets.warhammer-community.com/000_faction_pack_genestealer_cults-vmkwgeydbr-sh7picbeqo.pdf",
-   "file": "000_faction_pack_genestealer_cults-vmkwgeydbr-sh7picbeqo.pdf",
-   "date": "22/07/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_genestealer_cults-3kpytoxbg1-lewrrquitj.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_genestealer_cults-3kpytoxbg1-lewrrquitj.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
   "grey_knights": {
    "name": "Grey Knights",
-   "url": "https://assets.warhammer-community.com/eng_30-09_wh40k_faction_pack_grey_knights-jnrahwb1qf-ubjtmdlivm.pdf",
-   "file": "eng_30-09_wh40k_faction_pack_grey_knights-jnrahwb1qf-ubjtmdlivm.pdf",
-   "date": "30/09/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_grey_knights-r8eqv1lhwz-eowsyoemht.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
   "imperial_agents": {
    "name": "Imperial Agents",
-   "url": "https://assets.warhammer-community.com/eng_14-10_wh40k_-faction_pack_imperial_agents-5bv5lemlti-phvkqckp17.pdf",
-   "file": "eng_14-10_wh40k_-faction_pack_imperial_agents-5bv5lemlti-phvkqckp17.pdf",
-   "date": "14/10/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_imperial_agents-a078mjjkhs-7aqwf9mpbr.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_imperial_agents-a078mjjkhs-7aqwf9mpbr.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
   "imperial_knights": {
    "name": "Imperial Knights",
-   "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_imperial_knights-n1irjnjygs-w8jfnk8kdn.pdf",
-   "file": "eng_wh40k_faction_pack_imperial_knights-n1irjnjygs-w8jfnk8kdn.pdf",
-   "date": "26/08/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_imperial_knights-wo4czeuoum-h6blilf4a0.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
   "leagues_of_votann": {
    "name": "Leagues of Votann",
-   "url": "https://assets.warhammer-community.com/eng_14-10_wh40k_faction_pack_leagues_of_votann-os3nsdjlao-buac8a7pzn.pdf",
-   "file": "eng_14-10_wh40k_faction_pack_leagues_of_votann-os3nsdjlao-buac8a7pzn.pdf",
-   "date": "14/10/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_leagues_of_votann-vz9hxjarxv-jbt8fzanu4.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_leagues_of_votann-vz9hxjarxv-jbt8fzanu4.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
   "necrons": {
    "name": "Necrons",
-   "url": "https://assets.warhammer-community.com/eng_30-09_wh40k_faction_pack_necrons-1urphgbmpy-wbhocjbaba.pdf",
-   "file": "eng_30-09_wh40k_faction_pack_necrons-1urphgbmpy-wbhocjbaba.pdf",
-   "date": "30/09/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_necrons-pkiznjz5rf-w2rh5jkc5r.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
@@ -180,33 +180,33 @@
   },
   "thousand_sons": {
    "name": "Thousand Sons",
-   "url": "https://assets.warhammer-community.com/eng_30-09_wh40k_faction_pack_thousand_sons-4lioijwxdj-otjrinzt8c.pdf",
-   "file": "eng_30-09_wh40k_faction_pack_thousand_sons-4lioijwxdj-otjrinzt8c.pdf",
-   "date": "30/09/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_thousand_sons-9luon1qxnc-5upbggcjr3.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
   "tyranids": {
    "name": "Tyranids",
-   "url": "https://assets.warhammer-community.com/eng_14-10_wh40k_faction_pack_tyranids-an12izciwp-np2hnkcsje.pdf",
-   "file": "eng_14-10_wh40k_faction_pack_tyranids-an12izciwp-np2hnkcsje.pdf",
-   "date": "14/10/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
   "tau_empire": {
    "name": "T’au Empire",
-   "url": "https://assets.warhammer-community.com/eng_wh40k_faction_pack_tau_empire-sxhzmfrlud-mpzjzuhupn.pdf",
-   "file": "eng_wh40k_faction_pack_tau_empire-sxhzmfrlud-mpzjzuhupn.pdf",
-   "date": "26/08/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_tau_empire-5nj5glatuz-4sghjd4hlq.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_tau_empire-5nj5glatuz-4sghjd4hlq.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   },
   "world_eaters": {
    "name": "World Eaters",
-   "url": "https://assets.warhammer-community.com/eng_30-09_wh40k_faction_pack_world_eaters-rxxj1fzeoh-kfx1cectxb.pdf",
-   "file": "eng_30-09_wh40k_faction_pack_world_eaters-rxxj1fzeoh-kfx1cectxb.pdf",
-   "date": "30/09/2026",
+   "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.pdf",
+   "file": "eng_09-12_warhammer_40000_faction_pack_world_eaters-skqu1nmdkm-0cafykrggh.pdf",
+   "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
   }
