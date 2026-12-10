@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T11:58:20+00:00",
+ "fetched_at": "2026-12-10T03:39:16+00:00",
  "source": "https://www.warhammer-community.com/en-gb/downloads/warhammer-40000/",
  "packs": {
   "adepta_sororitas": {
@@ -7,14 +7,6 @@
    "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_adepta_sororitas-brgttadtnd-o7uqj1145n.pdf",
    "file": "eng_09-12_warhammer_40000_faction_pack_adepta_sororitas-brgttadtnd-o7uqj1145n.pdf",
    "date": "09/12/2026",
-   "lang": "en",
-   "kind": "pack"
-  },
-  "adeptus_custodes": {
-   "name": "Adeptus Custodes",
-   "url": "https://assets.warhammer-community.com/eng_30-09_wh40k_faction_pack_adeptus_custodes-xlscee8b1b-b1evo9u920.pdf",
-   "file": "eng_30-09_wh40k_faction_pack_adeptus_custodes-xlscee8b1b-b1evo9u920.pdf",
-   "date": "30/09/2026",
    "lang": "en",
    "kind": "pack"
   },
@@ -161,14 +153,6 @@
    "date": "09/12/2026",
    "lang": "en",
    "kind": "pack"
-  },
-  "space_marines": {
-   "name": "Space Marines",
-   "url": "https://assets.warhammer-community.com/eng_14-10_wh40k_printed_product_updates_space_marines_updates-91hillwcff-wzs8qnozam.pdf",
-   "file": "eng_14-10_wh40k_printed_product_updates_space_marines_updates-91hillwcff-wzs8qnozam.pdf",
-   "date": "14/10/2026",
-   "lang": "en",
-   "kind": "updates"
   },
   "space_wolves": {
    "name": "Space Wolves",
