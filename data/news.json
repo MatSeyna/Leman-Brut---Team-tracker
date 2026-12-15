@@ -1,6 +1,13 @@
 {
- "fetched_at": "2026-12-14T03:58:54+00:00",
+ "fetched_at": "2026-12-15T10:18:44+00:00",
  "goonhammer": [
+  {
+   "title": "[40k] Weekend Update: December 13, 2026",
+   "url": "https://www.tabletopbattles.com/40k-weekend-update-december-13-2026/",
+   "date": "2026-12-14T17:11:03+00:00",
+   "summary": "The Weekend Update is here, covering the 40k and non-40k goings on at Everwinter in Massachusetts and more across the world!",
+   "image": null
+  },
   {
    "title": "[40K] Competitive Innovations in 11th: World Championships of Warhammer Week 2026 pt.3",
    "url": "https://www.tabletopbattles.com/40k-competitive-innovations-in-11th-world-championships-of-warhammer-week-2026-pt-3/",
@@ -28,16 +35,27 @@
    "date": "2026-12-11T15:00:55+00:00",
    "summary": "This week in Ruleshammer 11th Edition, we look at the changes made in this week's Dataslate, especially to various movement rules and rulings.",
    "image": null
-  },
-  {
-   "title": "[40K] The December 2026 Balance Update: Overview",
-   "url": "https://www.tabletopbattles.com/40k-the-december-2026-balance-update-overview/",
-   "date": "2026-12-10T14:27:55+00:00",
-   "summary": "Here's all our thoughts on yesterday's 40K Dataslate in one place, either via link or with direct, bigger picture takeaways right in the piece.",
-   "image": null
   }
  ],
  "wcfr": [
+  {
+   "title": "Que brûle la galaxie avec des figurines classiques du Chaos en Fabrication à la Demande",
+   "url": "https://www.warhammer-community.com/fr-fr/articles/d1bx5qb6/que-brule-la-galaxie-avec-des-figurines-classiques-du-chaos-en-fabrication-a-la-demande/",
+   "date": "2026-12-14T00:00:00+00:00",
+   "summary": "Le Warp s’ouvre, et des figurines Warhammer 40,000 classiques reviennent par notre service de Fabrication à la Demande.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/mto_csm-dec14-1-feature-qwhgwy8xbu.png",
+   "lang": "fr",
+   "uuid": "d1bx5qb6"
+  },
+  {
+   "title": "Astartes II – Meet the squad: day 1",
+   "url": "https://www.warhammer-community.com/en-gb/articles/qqa3pdf9/astartes-ii-meet-the-squad-day-1/",
+   "date": "2026-12-14T00:00:00+00:00",
+   "summary": "Get to know the unit from the Warhammer 40,000 animation.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart1-dec14-1-feature-wmwpxormen.jpg",
+   "lang": "en",
+   "uuid": "qqa3pdf9"
+  },
   {
    "title": "L’Aperçu du Dimanche – Astartes II débarque sous peu !",
    "url": "https://www.warhammer-community.com/fr-fr/articles/uvazep7u/lapercu-du-dimanche-astartes-ii-debarque-sous-peu/",
@@ -64,24 +82,6 @@
    "image": "https://assets.warhammer-community.com/40k_update-dec09-1-feature-t8lqvxob1f.jpg",
    "lang": "en",
    "uuid": "hinyh1uu"
-  },
-  {
-   "title": "Warhammer 40,000: December update – Xenos armies",
-   "url": "https://www.warhammer-community.com/en-gb/articles/zc6wtedd/warhammer-40000-december-update-xenos-armies/",
-   "date": "2026-12-09T00:00:00+00:00",
-   "summary": "There are big updates afoot – see how they’ll impact your armies.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/40k_xenosupdate-dec09-1-feature-9syrzhcevv.jpg",
-   "lang": "en",
-   "uuid": "zc6wtedd"
-  },
-  {
-   "title": "Warhammer 40,000: December update – Forces of Chaos",
-   "url": "https://www.warhammer-community.com/en-gb/articles/moqhz9rf/warhammer-40000-december-update-forces-of-chaos/",
-   "date": "2026-12-08T00:00:00+00:00",
-   "summary": "There are big updates afoot – see how they’ll impact your armies.",
-   "image": "https://assets.warhammer-community.com/40k_chaosupdate-dec08-1-feature-zoc3zcm8yd.jpg",
-   "lang": "en",
-   "uuid": "moqhz9rf"
   }
  ]
 }
