@@ -1,6 +1,13 @@
 {
- "fetched_at": "2026-12-16T06:06:35+00:00",
+ "fetched_at": "2026-12-16T21:23:02+00:00",
  "goonhammer": [
+  {
+   "title": "[40k] Competitive Innovations in 11th: Spaced Out pt.1",
+   "url": "https://www.tabletopbattles.com/40k-competitive-innovations-in-11th-spaced-out-pt-1/",
+   "date": "2026-12-16T14:00:51+00:00",
+   "summary": "The metagame agrees to take a post-Dataslate week off from Space Marrines in part 1 of Competitive Innovations.",
+   "image": null
+  },
   {
    "title": "[40k] Weekend Update: December 13, 2026",
    "url": "https://www.tabletopbattles.com/40k-weekend-update-december-13-2026/",
@@ -28,16 +35,18 @@
    "date": "2026-12-11T15:00:55+00:00",
    "summary": "This week in Ruleshammer 11th Edition, we look at the changes made in this week's Dataslate, especially to various movement rules and rulings.",
    "image": null
-  },
-  {
-   "title": "[40K] The December 2026 Balance Update: Overview",
-   "url": "https://www.tabletopbattles.com/40k-the-december-2026-balance-update-overview/",
-   "date": "2026-12-10T14:27:55+00:00",
-   "summary": "Here's all our thoughts on yesterday's 40K Dataslate in one place, either via link or with direct, bigger picture takeaways right in the piece.",
-   "image": null
   }
  ],
  "wcfr": [
+  {
+   "title": "Astartes II – Meet the Squad: Day 3",
+   "url": "https://www.warhammer-community.com/en-gb/articles/xzqfrvn6/astartes-ii-meet-the-squad-day-3/",
+   "date": "2026-12-16T00:00:00+00:00",
+   "summary": "Get to know the unit from the Warhammer 40,000 animation.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart3-dec16-1-feature-kge5kjatzc.jpg",
+   "lang": "en",
+   "uuid": "xzqfrvn6"
+  },
   {
    "title": "Astartes II – Meet the Squad: Day 2",
    "url": "https://www.warhammer-community.com/en-gb/articles/usko9wv5/astartes-ii-meet-the-squad-day-2/",
@@ -73,15 +82,6 @@
    "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart1-dec14-1-feature-wmwpxormen.jpg",
    "lang": "en",
    "uuid": "qqa3pdf9"
-  },
-  {
-   "title": "L’Aperçu du Dimanche – Astartes II débarque sous peu !",
-   "url": "https://www.warhammer-community.com/fr-fr/articles/uvazep7u/lapercu-du-dimanche-astartes-ii-debarque-sous-peu/",
-   "date": "2026-12-13T00:00:00+00:00",
-   "summary": "Sortez le popcorn ! L’événement animé Warhammer le plus attendu de l’année arrive.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/sundaypreview-dec13-1-feature_fre-lmqdu9mgxi.jpg",
-   "lang": "fr",
-   "uuid": "uvazep7u"
   }
  ]
 }
