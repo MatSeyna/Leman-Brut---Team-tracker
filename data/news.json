@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T10:18:44+00:00",
+ "fetched_at": "2026-12-16T06:06:35+00:00",
  "goonhammer": [
   {
    "title": "[40k] Weekend Update: December 13, 2026",
@@ -16,13 +16,6 @@
    "image": null
   },
   {
-   "title": "40k Badcast 193 - Roadkill with a Joker Smile",
-   "url": "https://www.tabletopbattles.com/40k-badcast-193-roadkill-with-a-joker-smile/",
-   "date": "2026-12-12T10:00:11+00:00",
-   "summary": "The 40k Badcast. The only Warhammer show to ask questions like, \"What dishes do the Primarchs bring to Thanksgiving dinner?\" And, \"Who's the most caked-up Ultramarine?\"",
-   "image": null
-  },
-  {
    "title": "[40K] Competitive Innovations in 11th: World Championships of Warhammer Week 2026 pt.2",
    "url": "https://www.tabletopbattles.com/40k-competitive-innovations-in-11th-world-championships-of-warhammer-week-2026-pt-2/",
    "date": "2026-12-11T20:36:32+00:00",
@@ -35,9 +28,34 @@
    "date": "2026-12-11T15:00:55+00:00",
    "summary": "This week in Ruleshammer 11th Edition, we look at the changes made in this week's Dataslate, especially to various movement rules and rulings.",
    "image": null
+  },
+  {
+   "title": "[40K] The December 2026 Balance Update: Overview",
+   "url": "https://www.tabletopbattles.com/40k-the-december-2026-balance-update-overview/",
+   "date": "2026-12-10T14:27:55+00:00",
+   "summary": "Here's all our thoughts on yesterday's 40K Dataslate in one place, either via link or with direct, bigger picture takeaways right in the piece.",
+   "image": null
   }
  ],
  "wcfr": [
+  {
+   "title": "Astartes II – Meet the Squad: Day 2",
+   "url": "https://www.warhammer-community.com/en-gb/articles/usko9wv5/astartes-ii-meet-the-squad-day-2/",
+   "date": "2026-12-15T00:00:00+00:00",
+   "summary": "Get to know the unit from the Warhammer 40,000 animation.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart1-dec14-1-feature-iieamiqi9e.jpg",
+   "lang": "en",
+   "uuid": "usko9wv5"
+  },
+  {
+   "title": "Astartes II ready to make its debut on Warhammer TV",
+   "url": "https://www.warhammer-community.com/en-gb/articles/jlqnjkyy/astartes-ii-ready-to-make-its-debut-on-warhammer-tv/",
+   "date": "2026-12-15T00:00:00+00:00",
+   "summary": "The action-packed Warhammer 40,000 animation Astartes II is released this week!",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/whplus-dec15-1-feature-egmaxkjmwd.jpg",
+   "lang": "en",
+   "uuid": "jlqnjkyy"
+  },
   {
    "title": "Que brûle la galaxie avec des figurines classiques du Chaos en Fabrication à la Demande",
    "url": "https://www.warhammer-community.com/fr-fr/articles/d1bx5qb6/que-brule-la-galaxie-avec-des-figurines-classiques-du-chaos-en-fabrication-a-la-demande/",
@@ -64,24 +82,6 @@
    "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/sundaypreview-dec13-1-feature_fre-lmqdu9mgxi.jpg",
    "lang": "fr",
    "uuid": "uvazep7u"
-  },
-  {
-   "title": "Précommandes du Samedi – Séraphons en magasin",
-   "url": "https://www.warhammer-community.com/fr-fr/articles/bhvrklp4/precommandes-du-samedi-seraphons-en-magasin/",
-   "date": "2026-12-12T00:00:00+00:00",
-   "summary": "Accomplissez le Grand Dessein, et rendez-vous dans le magasin le plus proche de chez vous.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/preorders-dec12-1-feature_fre-mbvcd7aze7.jpg",
-   "lang": "fr",
-   "uuid": "bhvrklp4"
-  },
-  {
-   "title": "The Warhammer 40,000 Balance Update",
-   "url": "https://www.warhammer-community.com/en-gb/articles/hinyh1uu/update-to-the-warhammer-40000-rules-site/",
-   "date": "2026-12-09T00:00:00+00:00",
-   "summary": "The Munitorum Field Manual is changing",
-   "image": "https://assets.warhammer-community.com/40k_update-dec09-1-feature-t8lqvxob1f.jpg",
-   "lang": "en",
-   "uuid": "hinyh1uu"
   }
  ]
 }
