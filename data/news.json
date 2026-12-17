@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T06:36:05+00:00",
+ "fetched_at": "2026-12-17T18:03:17+00:00",
  "goonhammer": [
   {
    "title": "[40k] Competitive Innovations in 11th: Spaced Out pt.1",
@@ -39,6 +39,15 @@
  ],
  "wcfr": [
   {
+   "title": "Astartes II – Meet the Squad: Day 4",
+   "url": "https://www.warhammer-community.com/en-gb/articles/bzyq7wno/astartes-ii-meet-the-squad-day-4/",
+   "date": "2026-12-17T00:00:00+00:00",
+   "summary": "Get to know the unit from the Warhammer 40,000 animation.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart4-dec17-1-feature-mxkji6uqe7.jpg",
+   "lang": "en",
+   "uuid": "bzyq7wno"
+  },
+  {
    "title": "Astartes II – Meet the Squad: Day 3",
    "url": "https://www.warhammer-community.com/en-gb/articles/xzqfrvn6/astartes-ii-meet-the-squad-day-3/",
    "date": "2026-12-16T00:00:00+00:00",
@@ -73,15 +82,6 @@
    "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/mto_csm-dec14-1-feature-qwhgwy8xbu.png",
    "lang": "fr",
    "uuid": "d1bx5qb6"
-  },
-  {
-   "title": "Astartes II – Meet the squad: day 1",
-   "url": "https://www.warhammer-community.com/en-gb/articles/qqa3pdf9/astartes-ii-meet-the-squad-day-1/",
-   "date": "2026-12-14T00:00:00+00:00",
-   "summary": "Get to know the unit from the Warhammer 40,000 animation.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart1-dec14-1-feature-wmwpxormen.jpg",
-   "lang": "en",
-   "uuid": "qqa3pdf9"
   }
  ]
 }
