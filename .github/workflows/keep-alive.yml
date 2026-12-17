@@ -1,10 +1,11 @@
 name: Supabase keep-alive
 
-# Free Supabase projects are paused after ~7 days without activity.
-# This pings the database every 3 days so "Leman App" stays awake.
+# Free Supabase projects are paused after a week of *low* activity
+# (a ping every 3 days was not enough). This pings the database every day,
+# and keep_alive() writes to the keep_alive table, so "Leman App" stays awake.
 on:
   schedule:
-    - cron: "37 6 */3 * *"   # every 3 days, about 07:37 / 08:37 Swiss time
+    - cron: "37 6 * * *"     # every day, about 07:37 / 08:37 Swiss time
   workflow_dispatch:          # lets you run it by hand from the Actions tab
 
 permissions:

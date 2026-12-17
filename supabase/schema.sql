@@ -230,14 +230,30 @@ end $$;
 -- Ensuite, exécuter supabase/securite.sql (droits au plus juste, double authentification).
 notify pgrst, 'reload schema';
 
--- Keep-alive : appelée tous les 3 jours par .github/workflows/keep-alive.yml
--- pour éviter la mise en pause du projet gratuit. Ne renvoie que l'heure, aucune donnée.
+-- Keep-alive : appelée chaque jour par .github/workflows/keep-alive.yml
+-- pour éviter la mise en pause du projet gratuit. Elle écrit dans une table
+-- d'une seule ligne (heure + compteur, aucune donnée perso) : un simple
+-- select now() ne comptait pas assez comme activité pour Supabase.
+create table if not exists public.keep_alive (
+  id int primary key default 1 check (id = 1),
+  pinged_at timestamptz not null default now(),
+  pings bigint not null default 0
+);
+insert into public.keep_alive (id) values (1) on conflict (id) do nothing;
+alter table public.keep_alive enable row level security;
+revoke all on table public.keep_alive from anon, authenticated;
+
 create or replace function public.keep_alive()
 returns timestamptz
 language sql
-stable
-security invoker
+volatile
+security definer
 set search_path = ''
-as $$ select now() $$;
+as $$
+  update public.keep_alive
+     set pinged_at = now(), pings = pings + 1
+   where id = 1
+  returning pinged_at
+$$;
 revoke all on function public.keep_alive() from public;
 grant execute on function public.keep_alive() to anon, authenticated;
