@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T05:54:01+00:00",
+ "fetched_at": "2026-12-18T17:53:09+00:00",
  "goonhammer": [
   {
    "title": "[40k] Competitive Innovations in 11th: Spaced Out pt.1",
@@ -39,6 +39,15 @@
  ],
  "wcfr": [
   {
+   "title": "Astartes II – Meet the Squad: Day 5",
+   "url": "https://www.warhammer-community.com/en-gb/articles/kbzpi7yr/astartes-ii-meet-the-squad-day-5/",
+   "date": "2026-12-18T00:00:00+00:00",
+   "summary": "Get to know the unit from the Warhammer 40,000 animation.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart5-dec18-1-feature-jjndnjtvxu.jpg",
+   "lang": "en",
+   "uuid": "kbzpi7yr"
+  },
+  {
    "title": "Astartes II – Meet the Squad: Day 4",
    "url": "https://www.warhammer-community.com/en-gb/articles/bzyq7wno/astartes-ii-meet-the-squad-day-4/",
    "date": "2026-12-17T00:00:00+00:00",
@@ -73,15 +82,6 @@
    "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/whplus-dec15-1-feature-egmaxkjmwd.jpg",
    "lang": "en",
    "uuid": "jlqnjkyy"
-  },
-  {
-   "title": "Que brûle la galaxie avec des figurines classiques du Chaos en Fabrication à la Demande",
-   "url": "https://www.warhammer-community.com/fr-fr/articles/d1bx5qb6/que-brule-la-galaxie-avec-des-figurines-classiques-du-chaos-en-fabrication-a-la-demande/",
-   "date": "2026-12-14T00:00:00+00:00",
-   "summary": "Le Warp s’ouvre, et des figurines Warhammer 40,000 classiques reviennent par notre service de Fabrication à la Demande.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/mto_csm-dec14-1-feature-qwhgwy8xbu.png",
-   "lang": "fr",
-   "uuid": "d1bx5qb6"
   }
  ]
 }
