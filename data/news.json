@@ -1,6 +1,20 @@
 {
- "fetched_at": "2026-12-19T05:43:17+00:00",
+ "fetched_at": "2026-12-19T17:16:48+00:00",
  "goonhammer": [
+  {
+   "title": "[40k] Rise of Empires, Rise of the Two Command Point Renaissance",
+   "url": "https://www.tabletopbattles.com/40k-rise-of-empires-rise-of-the-two-command-point-renaissance/",
+   "date": "2026-12-19T17:00:13+00:00",
+   "summary": "Jag took his Custodes to the Rise of the Empire GT last week and came back with thoughts about how the armies he played against, especially the woeful Chaos Knights.",
+   "image": null
+  },
+  {
+   "title": "[40k] Competitive Innovations in 11th: Spaced Out pt.3",
+   "url": "https://www.tabletopbattles.com/40k-competitive-innovations-in-11th-spaced-out-pt-3/",
+   "date": "2026-12-19T13:00:31+00:00",
+   "summary": "A new Marine threat emerges in part 3 of Competitive Innovations.",
+   "image": null
+  },
   {
    "title": "[40k] Competitive Innovations in 11th: Spaced Out pt.2",
    "url": "https://www.tabletopbattles.com/40k-competitive-innovations-in-11th-spaced-out-pt-2/",
@@ -21,23 +35,18 @@
    "date": "2026-12-14T17:11:03+00:00",
    "summary": "The Weekend Update is here, covering the 40k and non-40k goings on at Everwinter in Massachusetts and more across the world!",
    "image": null
-  },
-  {
-   "title": "[40K] Competitive Innovations in 11th: World Championships of Warhammer Week 2026 pt.3",
-   "url": "https://www.tabletopbattles.com/40k-competitive-innovations-in-11th-world-championships-of-warhammer-week-2026-pt-3/",
-   "date": "2026-12-12T14:00:37+00:00",
-   "summary": "We close out Competitive Innovations for the week with an Ork vs. Custodes clash.",
-   "image": null
-  },
-  {
-   "title": "[40K] Competitive Innovations in 11th: World Championships of Warhammer Week 2026 pt.2",
-   "url": "https://www.tabletopbattles.com/40k-competitive-innovations-in-11th-world-championships-of-warhammer-week-2026-pt-2/",
-   "date": "2026-12-11T20:36:32+00:00",
-   "summary": "Part 2 of Competitive Innovations in 40k for the week! Third coming tomorrow.",
-   "image": null
   }
  ],
  "wcfr": [
+  {
+   "title": "Christmas Countdown 19 – Wallpapers from Astartes II",
+   "url": "https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii/",
+   "date": "2026-12-19T00:00:00+00:00",
+   "summary": "Get some awesome artwork for your screen.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/astartes2wallpapers-dec19-1-feature-qthwnlelyk.jpg",
+   "lang": "en",
+   "uuid": "zr8mnkhr"
+  },
   {
    "title": "Watch Astartes II on Warhammer TV right now",
    "url": "https://www.warhammer-community.com/en-gb/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now/",
@@ -73,15 +82,6 @@
    "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart3-dec16-1-feature-kge5kjatzc.jpg",
    "lang": "en",
    "uuid": "xzqfrvn6"
-  },
-  {
-   "title": "Astartes II – Meet the Squad: Day 2",
-   "url": "https://www.warhammer-community.com/en-gb/articles/usko9wv5/astartes-ii-meet-the-squad-day-2/",
-   "date": "2026-12-15T00:00:00+00:00",
-   "summary": "Get to know the unit from the Warhammer 40,000 animation.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart1-dec14-1-feature-iieamiqi9e.jpg",
-   "lang": "en",
-   "uuid": "usko9wv5"
   }
  ]
 }
