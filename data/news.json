@@ -1,6 +1,27 @@
 {
- "fetched_at": "2026-12-21T06:17:59+00:00",
+ "fetched_at": "2026-12-21T21:17:07+00:00",
  "goonhammer": [
+  {
+   "title": "Competitive Intel: How to Get Better at 40k with Limited Time",
+   "url": "https://www.tabletopbattles.com/competitive-intel-how-to-get-better-at-40k-with-limited-time/",
+   "date": "2026-12-21T16:30:11+00:00",
+   "summary": "In today's subscriber only piece, Mike Pestilens talks about how to coach yourself up in 40k when you don't have time to grind out games every day of the week.",
+   "image": null
+  },
+  {
+   "title": "[40k] Weekend Update: December 21, 2026",
+   "url": "https://www.tabletopbattles.com/263126-2/",
+   "date": "2026-12-21T16:00:55+00:00",
+   "summary": "A brief weekend update on what went on over the last, slow weekend off before the holidays, both in 40K and elsewhere in the tabletop universe.",
+   "image": null
+  },
+  {
+   "title": "40k Badcast 194 - Smutton Chops",
+   "url": "https://www.tabletopbattles.com/40k-badcast-194-smutton-chops/",
+   "date": "2026-12-21T10:00:18+00:00",
+   "summary": "And they're back! After almost a month \"off\", the Badcast Bois have managed to get their shit together and create another fine podcast!",
+   "image": null
+  },
   {
    "title": "[40k] Rise of Empires, Rise of the Two Command Point Renaissance",
    "url": "https://www.tabletopbattles.com/40k-rise-of-empires-rise-of-the-two-command-point-renaissance/",
@@ -14,30 +35,18 @@
    "date": "2026-12-19T13:00:31+00:00",
    "summary": "A new Marine threat emerges in part 3 of Competitive Innovations.",
    "image": null
-  },
-  {
-   "title": "[40k] Competitive Innovations in 11th: Spaced Out pt.2",
-   "url": "https://www.tabletopbattles.com/40k-competitive-innovations-in-11th-spaced-out-pt-2/",
-   "date": "2026-12-18T21:20:03+00:00",
-   "summary": "Part 2 of Competitive Innovations in 40K is here, covering the immediate post-Dataslate landscape!",
-   "image": null
-  },
-  {
-   "title": "[40k] Competitive Innovations in 11th: Spaced Out pt.1",
-   "url": "https://www.tabletopbattles.com/40k-competitive-innovations-in-11th-spaced-out-pt-1/",
-   "date": "2026-12-16T14:00:51+00:00",
-   "summary": "The metagame agrees to take a post-Dataslate week off from Space Marrines in part 1 of Competitive Innovations.",
-   "image": null
-  },
-  {
-   "title": "[40k] Weekend Update: December 13, 2026",
-   "url": "https://www.tabletopbattles.com/40k-weekend-update-december-13-2026/",
-   "date": "2026-12-14T17:11:03+00:00",
-   "summary": "The Weekend Update is here, covering the 40k and non-40k goings on at Everwinter in Massachusetts and more across the world!",
-   "image": null
   }
  ],
  "wcfr": [
+  {
+   "title": "Compte à Rebours Avant Noël, Jour 21 : Le Chant Funèbre de Morkaï",
+   "url": "https://www.warhammer-community.com/fr-fr/articles/wijx44ss/compte-a-rebours-avant-noel-jour-21-le-chant-funebre-de-morkai/",
+   "date": "2026-12-21T00:00:00+00:00",
+   "summary": "Découvrez un chant funéraire fenrissien.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/1-feature-lkfdrgx6i3.jpg",
+   "lang": "fr",
+   "uuid": "wijx44ss"
+  },
   {
    "title": "L’Aperçu du Dimanche – Les Traqueurs d’Élite jaillissent des ombres",
    "url": "https://www.warhammer-community.com/fr-fr/articles/x6ca6vsf/lapercu-du-dimanche-les-traqueurs-delite-jaillissent-des-ombres/",
@@ -73,15 +82,6 @@
    "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart5-dec18-1-feature-jjndnjtvxu.jpg",
    "lang": "en",
    "uuid": "kbzpi7yr"
-  },
-  {
-   "title": "Astartes II – Meet the Squad: Day 4",
-   "url": "https://www.warhammer-community.com/en-gb/articles/bzyq7wno/astartes-ii-meet-the-squad-day-4/",
-   "date": "2026-12-17T00:00:00+00:00",
-   "summary": "Get to know the unit from the Warhammer 40,000 animation.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart4-dec17-1-feature-mxkji6uqe7.jpg",
-   "lang": "en",
-   "uuid": "bzyq7wno"
   }
  ]
 }
