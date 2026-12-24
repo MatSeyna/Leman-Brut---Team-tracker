@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T06:43:25+00:00",
+ "fetched_at": "2026-12-24T19:14:16+00:00",
  "goonhammer": [
   {
    "title": "[40k] Competitive Innovations in 11th: Krumpin' Christmas",
@@ -39,6 +39,15 @@
  ],
  "wcfr": [
   {
+   "title": "Watch part 2 of Astartes II right now",
+   "url": "https://www.warhammer-community.com/en-gb/articles/gfpguv7w/watch-part-2-of-astartes-ii-right-now/",
+   "date": "2026-12-24T00:00:00+00:00",
+   "summary": "The animation’s epic conclusion is here.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/astartes2ep2_watchnow-date24-1-feature-bpq81hh6oa.jpg",
+   "lang": "en",
+   "uuid": "gfpguv7w"
+  },
+  {
    "title": "Christmas Countdown 23: Carcharodons: Grey Harvest extract",
    "url": "https://www.warhammer-community.com/en-gb/articles/fbhfq1fh/christmas-countdown-23-carcharodons-grey-harvest-extract/",
    "date": "2026-12-23T00:00:00+00:00",
@@ -73,15 +82,6 @@
    "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/1-feature-lkfdrgx6i3.jpg",
    "lang": "fr",
    "uuid": "wijx44ss"
-  },
-  {
-   "title": "L’Aperçu du Dimanche – Les Traqueurs d’Élite jaillissent des ombres",
-   "url": "https://www.warhammer-community.com/fr-fr/articles/x6ca6vsf/lapercu-du-dimanche-les-traqueurs-delite-jaillissent-des-ombres/",
-   "date": "2026-12-20T00:00:00+00:00",
-   "summary": "De nouveaux fantassins d’élite pour les fers de lance des Legiones Astartes dans les précommandes de la semaine prochaine.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/sundaypreview-dec20-1-feature_fre-vytfu1dwjg.jpg",
-   "lang": "fr",
-   "uuid": "x6ca6vsf"
   }
  ]
 }
