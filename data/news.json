@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T06:57:05+00:00",
+ "fetched_at": "2026-12-25T18:59:44+00:00",
  "goonhammer": [
   {
    "title": "[40k] Competitive Innovations in 11th: Krumpin' Christmas",
@@ -39,6 +39,24 @@
  ],
  "wcfr": [
   {
+   "title": "La Révélation du Jour de Noël – Le Titan Warhound, désormais en plastique",
+   "url": "https://www.warhammer-community.com/fr-fr/articles/lhed7nqy/la-revelation-du-jour-de-noel-le-titan-warhound-desormais-en-plastique/",
+   "date": "2026-12-25T00:00:00+00:00",
+   "summary": "Voici pour vous la plus grande figurine Warhammer en plastique jamais vue.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/1-feature-qjh3kjl4ue.jpg",
+   "lang": "fr",
+   "uuid": "lhed7nqy"
+  },
+  {
+   "title": "Make it a classic kit Christmas with Made to Orders",
+   "url": "https://www.warhammer-community.com/en-gb/articles/hwnozk1h/make-it-a-classic-kit-christmas-with-made-to-orders/",
+   "date": "2026-12-25T00:00:00+00:00",
+   "summary": "Grab Daemons, the Legion of the Damned, and fan-favourite novels.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/xmas_mto-dec25-1-feature-dihp0ldb6t.jpg",
+   "lang": "en",
+   "uuid": "hwnozk1h"
+  },
+  {
    "title": "Watch part 2 of Astartes II right now",
    "url": "https://www.warhammer-community.com/en-gb/articles/gfpguv7w/watch-part-2-of-astartes-ii-right-now/",
    "date": "2026-12-24T00:00:00+00:00",
@@ -64,24 +82,6 @@
    "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/astartes2_locations-dec22-1-feature-yyreurdfof.jpg",
    "lang": "en",
    "uuid": "mo2i7wdq"
-  },
-  {
-   "title": "Watch the final part of Astartes II in just two days",
-   "url": "https://www.warhammer-community.com/en-gb/articles/qvob8cze/watch-the-final-part-of-astartes-ii-in-just-two-days/",
-   "date": "2026-12-22T00:00:00+00:00",
-   "summary": "A look ahead at this week’s upcoming Warhammer TV episodes.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/whplus-dec22-1-feature_new-cyhjzyzerx.jpg",
-   "lang": "en",
-   "uuid": "qvob8cze"
-  },
-  {
-   "title": "Compte à Rebours Avant Noël, Jour 21 : Le Chant Funèbre de Morkaï",
-   "url": "https://www.warhammer-community.com/fr-fr/articles/wijx44ss/compte-a-rebours-avant-noel-jour-21-le-chant-funebre-de-morkai/",
-   "date": "2026-12-21T00:00:00+00:00",
-   "summary": "Découvrez un chant funéraire fenrissien.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/1-feature-lkfdrgx6i3.jpg",
-   "lang": "fr",
-   "uuid": "wijx44ss"
   }
  ]
 }
