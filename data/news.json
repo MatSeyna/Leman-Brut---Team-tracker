@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T07:19:59+00:00",
+ "fetched_at": "2026-12-31T20:12:57+00:00",
  "goonhammer": [
   {
    "title": "[40k] Weekend Update: December 28, 2026",
@@ -24,6 +24,15 @@
   }
  ],
  "wcfr": [
+  {
+   "title": "Un nouveau Commandant Suprême de l’Empire T’au dirige la Grande Expansion",
+   "url": "https://www.warhammer-community.com/fr-fr/articles/jcdkabik/un-nouveau-commandant-supreme-de-lempire-tau-dirige-la-grande-expansion/",
+   "date": "2026-12-31T00:00:00+00:00",
+   "summary": "Des nouvelles exo-armures, des classiques revisités, et d’autres révélations encore pour Warhammer 40,000.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/1-feature02-irwensqpu4.jpg",
+   "lang": "fr",
+   "uuid": "jcdkabik"
+  },
   {
    "title": "La Révélation du Jour de Noël – Le Titan Warhound, désormais en plastique",
    "url": "https://www.warhammer-community.com/fr-fr/articles/lhed7nqy/la-revelation-du-jour-de-noel-le-titan-warhound-desormais-en-plastique/",
@@ -59,15 +68,6 @@
    "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/xmascountdown23-1-feature-hw4w1vkdae.jpg",
    "lang": "en",
    "uuid": "fbhfq1fh"
-  },
-  {
-   "title": "Astartes II: Into the space hulk",
-   "url": "https://www.warhammer-community.com/en-gb/articles/mo2i7wdq/astartes-ii-into-the-space-hulk/",
-   "date": "2026-12-22T00:00:00+00:00",
-   "summary": "A look at the environments in the new Warhammer 40,000 animation.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/astartes2_locations-dec22-1-feature-yyreurdfof.jpg",
-   "lang": "en",
-   "uuid": "mo2i7wdq"
   }
  ]
 }
