@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T07:38:06+00:00",
+ "fetched_at": "2027-01-01T20:29:00+00:00",
  "goonhammer": [
   {
    "title": "[40k] Weekend Update: December 28, 2026",
@@ -24,6 +24,15 @@
   }
  ],
  "wcfr": [
+  {
+   "title": "Classic Khorne kits return via Made to Order",
+   "url": "https://www.warhammer-community.com/en-gb/articles/zzgepo5l/classic-khorne-kits-return-via-made-to-order/",
+   "date": "2027-01-01T00:00:00+00:00",
+   "summary": "Lead the charge into 2027 with classic followers of the Blood God.",
+   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/daemons_mto-jan01-1-feature-d8o0dw7xny.jpg",
+   "lang": "en",
+   "uuid": "zzgepo5l"
+  },
   {
    "title": "Un nouveau Commandant Suprême de l’Empire T’au dirige la Grande Expansion",
    "url": "https://www.warhammer-community.com/fr-fr/articles/jcdkabik/un-nouveau-commandant-supreme-de-lempire-tau-dirige-la-grande-expansion/",
@@ -59,15 +68,6 @@
    "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/astartes2ep2_watchnow-date24-1-feature-bpq81hh6oa.jpg",
    "lang": "en",
    "uuid": "gfpguv7w"
-  },
-  {
-   "title": "Christmas Countdown 23: Carcharodons: Grey Harvest extract",
-   "url": "https://www.warhammer-community.com/en-gb/articles/fbhfq1fh/christmas-countdown-23-carcharodons-grey-harvest-extract/",
-   "date": "2026-12-23T00:00:00+00:00",
-   "summary": "Follow the brutal Space Marines into action in an extract from a forthcoming novel.",
-   "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/xmascountdown23-1-feature-hw4w1vkdae.jpg",
-   "lang": "en",
-   "uuid": "fbhfq1fh"
   }
  ]
 }
